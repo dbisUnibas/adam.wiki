@@ -1,25 +1,16 @@
-# Syntax
+dbADAM is a database system based on PostgreSQL that supports nearest neigbour retrieval for feature vector data. In addition, it comes with Vector Approximation-File to make querying more efficient.
 
-ADAM is based on PostgreSQL 9.3 and therefore supports the same SQL syntax. For the IR elements, note the following syntax.
+Find more information on dbADAM in the following publications:
 
-## CREATE
+- Ivan Giangreco, Ihab Al Kabary, and Heiko Schuldt (2014): ADAM — A Database and Information Retrieval System for Big Multimedia Collections. Proceedings of the 3rd IEEE International Congress on Big Data. Anchorage, USA. 
+http://dx.doi.org/10.1109/BigData.Congress.2014.66
 
-ADAM comes with a `feature` data type to store feature vectors (i.e., float arrays). 
+- Ivan Giangreco, Ihab Al Kabary, and Heiko Schuldt (2014): ADAM — A System for Jointly Providing IR and Database Queries in Large-Scale Multimedia Retrieval. SIGIR '14: Proceedings of the 37th International ACM SIGIR Conference on Research & Development in Information Retrieval Proceedings. Gold Coast, Australia.
+http://doi.acm.org/10.1145/2600428.2611182
 
-Example: `CREATE TABLE mytable (id INT, f feature)`
+ADAM is being developed in the course of the iMotion project (http://imotion-project.eu) at the Databases and Information Systems Research Group (http://dbis.cs.unibas.ch) at the University of Basel, Switzerland.
 
-Feature vectors are always specified as '<dim1,dim2,dim3,...,dimN>'.
+Find more information on the following pages:
 
-## INDEX
-
-ADAM supports Vector Approximation-File (VA-File) for indexing feature vectors with the option of equidistant marks and equifrequent marks. 
-
-Example: `CREATE VA ON mytable (f) USING EQUIFREQUENT MARKS`
-
-Example: `CREATE VA ON mytable (f) USING EQUIDISTANT MARKS`
-
-## SELECT
-
-For k nearest neighbor queries, ADAM supports the following syntax:
-
-Example: `SELECT ... FROM mytable USING DISTANCE MINKOWSKI(1)(f, '<0.1,0.2,0.3>') LIMIT 100`
+* [[Installation|installation]]
+* [[Syntax|syntax]]
