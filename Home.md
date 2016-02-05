@@ -10,6 +10,10 @@ http://doi.acm.org/10.1145/2600428.2611182
 
 ADAM is being developed in the course of the iMotion project (http://imotion-project.eu) at the Databases and Information Systems Research Group (http://dbis.cs.unibas.ch) at the University of Basel, Switzerland.
 
+
+***
+
+
 Find more information on the following pages:
 
 * [[Installation|installation]]
